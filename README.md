@@ -1,10 +1,73 @@
 # Personal Growth Skills
 
-**用八个 Codex 技能练习做决定。** 从界定问题、理解生意、设计方案，到带团队、验证机会和回看判断，每个技能都可以单独使用。
+Personal Growth Skills 是一套用 AI 训练独立判断力的 Codex 技能，涵盖从发现问题、做决策到项目复盘的 8 个场景。
+
+## 为什么会有这个项目？
+
+我发现自己在使用 AI 这件事上，还挺矛盾的。
+
+AI 做得不够好，我就想方设法地教它。把自己的知识、经验、思考方式告诉它，反复纠正它，甚至把自己对一件事情好坏的判断标准都写进 Skill 里。
+
+等它真的做得比我还好了，我又开始焦虑了。
+
+尤其是当我发现，一些自己过去引以为傲的、花了好几年才慢慢积累起来的能力，竟然可以在这么短的时间内被 AI 吸收，甚至超越。更有意思的是，整个过程中，最积极推动这件事的人，恰好是我自己。
+
+**我一直在训练 AI，那谁在训练我？**
+
+我开始重新思考自己使用 AI 的方式。
+
+假设以前需要一天完成的工作，现在一个小时就可以完成了。然后呢？剩下的七个小时，我应该用来完成另外七天的工作吗？
+
+照这个思路发展下去，AI 越来越聪明，公司的效率越来越高，我的工作量越来越大。好像哪里不太对。
+
+## 我也想蒸馏一下 AI
+
+比如，AI 给了我一个比我原来想得更好的方案。
+
+以前我可能会觉得，嗯，有道理，就这么做吧。然后很开心地进入下一个任务。
+
+现在我会想多问几句。为什么你能想到这一点，而我没有想到？是因为你比我多掌握了一些信息，还是我们思考这个问题的方式就不一样？如果是后者，你能不能把这个思考过程教给我？
+
+再换一个完全不同的业务场景，让我自己试试。
+
+毕竟，**看完答案觉得有道理，和自己能想到，差得还是挺远的。**
+
+我觉得工作本身就是一个非常好的学习场景。每天都在接触真实的问题，做各种各样的决策，还有机会看到这些决策最终产生了什么结果。只是很多时候，一个项目做完，紧接着就是下一个项目。几年下来，做过的事情越来越多，其中到底有多少转化成了自己的能力，其实很难说。
+
+而 AI 恰好有能力帮我把这些事情重新梳理一遍，甚至陪我反复练习。
+
+## 所以，我做了这套 Skills
+
+初衷很简单，**用 AI 武装自己。**
+
+重复性的工作，我当然希望它能尽可能地替我完成，最好一点都不用我操心。但遇到值得学习的东西，我希望它能教会我。碰到重要的决策，我希望它能站在不同的立场上挑战我，尤其是那些我自己已经觉得想得很周全的事情。
+
+另外，我还希望它能偶尔站在我个人的角度，帮我算一笔账。
+
+比如，我正在推动一项自动化改革。如果这件事做成了，原来需要我花大量时间完成的工作，以后都可以交给 AI。那我接下来应该去做什么？我有没有机会参与更重要的决策，负责更大的业务范围？我创造的这些价值，有多少能够转化为自己的收益？
+
+再现实一点，如果有一天离开了现在的工作环境，拿掉原有的平台、资源和人脉，我还剩下多少独立创造价值的能力？
+
+带着这些问题，我目前整理了八个 Skills。
+
+| Skill | 我想练习什么 |
+| --- | --- |
+| [pg-personal-development](skills/pg-personal-development/SKILL.md) | 认识自己的优势和盲区，检验自己到底学会了多少 |
+| [pg-project-framing](skills/pg-project-framing/SKILL.md) | 跳出已有的思路，判断一个问题究竟值不值得解决 |
+| [pg-business-consulting](skills/pg-business-consulting/SKILL.md) | 快速理解一个陌生行业，看懂一门生意 |
+| [pg-product-chain-review](skills/pg-product-chain-review/SKILL.md) | 发现真实需求，做出有人愿意持续使用的产品 |
+| [pg-technical-design-review](skills/pg-technical-design-review/SKILL.md) | 理解技术原理，逐渐具备独立的架构设计和判断能力 |
+| [pg-organization-leadership](skills/pg-organization-leadership/SKILL.md) | 理解组织、利益和人，学会调动资源，把事情做成 |
+| [pg-business-building](skills/pg-business-building/SKILL.md) | 发现商业机会，验证一个想法到底能不能赚到钱 |
+| [pg-project-retrospective](skills/pg-project-retrospective/SKILL.md) | 把做过的事情转化成下一次可以用得上的经验 |
+
+这些也是我自己想要持续提升的能力。有些已经有了一定的积累，有些还在摸索。
+
+至于这套东西到底有没有用，我想给自己留一道题，过一年再来回答。
+
+**这一年，AI 又学会了很多以前只有我能做的事情。那我呢？我学会了哪些以前自己做不到的事情？**
 
 [English quick start](README.en.md) · [一题八练](examples/print-studio.md) · [安装](#安装) · [使用边界](#使用边界)
-
-`pg` 是 **Personal Growth** 的缩写。技能内容为中文，目录名与调用名一致。
 
 ## 先试一道题
 
@@ -26,20 +89,9 @@ $pg-project-framing 我只能投入半天做验证。请给出两种解释，
 
 还没安装？打开[题目与练习](examples/print-studio.md)，可以直接在纸上作答。所有案例均为虚构。
 
-## 选一个技能开始
-
-| 此刻想解决的问题 | 技能 | 你会得到什么 |
-| --- | --- | --- |
-| 怎样做一次独立判断？ | [pg-personal-development](skills/pg-personal-development/SKILL.md) | 分轮练习、反证与反馈 |
-| 应该先解决哪个问题？ | [pg-project-framing](skills/pg-project-framing/SKILL.md) | 可选方案与改判条件 |
-| 这门生意靠什么赚钱？ | [pg-business-consulting](skills/pg-business-consulting/SKILL.md) | 一笔交易的拆解与投入取舍 |
-| 用户真的需要这个功能吗？ | [pg-product-chain-review](skills/pg-product-chain-review/SKILL.md) | 最小试验与可观察的验收任务 |
-| 哪种设计能扛住关键故障？ | [pg-technical-design-review](skills/pg-technical-design-review/SKILL.md) | 替代方案、故障推演与验证计划 |
-| 我离开后团队接得住吗？ | [pg-organization-leadership](skills/pg-organization-leadership/SKILL.md) | 授权边界、反对意见与交接演练 |
-| 有人愿意付钱吗？ | [pg-business-building](skills/pg-business-building/SKILL.md) | 报价假设、单位经济性与退出条件 |
-| 这次结果能教会我什么？ | [pg-project-retrospective](skills/pg-project-retrospective/SKILL.md) | 证据、例外与下一次验证动作 |
-
 ## 安装
+
+`pg` 是 **Personal Growth** 的缩写。技能内容为中文，目录名与调用名一致。
 
 每个目录内只有 `SKILL.md` 与 `agents/openai.yaml`。可以下载仓库 ZIP，解压后将需要的 `skills/pg-*` 目录复制到个人技能目录 `~/.agents/skills/`。保留每个技能的文件夹层级。若已有同名目录，先核对差异。
 
