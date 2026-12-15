@@ -1,0 +1,4 @@
+interface:
+  display_name: "验证产品是否值得做"
+  short_description: "从真实替代行为出发，设计一个小试验并追到用户能确认的结果"
+  default_prompt: "用 $pg-product-chain-review 把这项功能缩到最小试验，并给出用户亲自操作的验收方式。"

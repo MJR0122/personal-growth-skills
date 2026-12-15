@@ -1,0 +1,4 @@
+interface:
+  display_name: "把问题问清楚"
+  short_description: "把一个模糊请求改写成可选择、可检验、有明确期限的决策问题"
+  default_prompt: "用 $pg-project-framing 帮我判断下周最值得做什么，并说明什么证据会改变选择。"

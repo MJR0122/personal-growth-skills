@@ -1,0 +1,4 @@
+interface:
+  display_name: "读懂一门生意"
+  short_description: "从一次交易拆出价值来源、成本约束和能改变经营选择的证据"
+  default_prompt: "用 $pg-business-consulting 从一笔交易解释收入和成本，找出最容易误判的经营指标。"

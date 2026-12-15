@@ -1,0 +1,4 @@
+interface:
+  display_name: "解释技术取舍"
+  short_description: "比较两种实现路径，用故障场景检验关键约束、恢复办法与成本"
+  default_prompt: "用 $pg-technical-design-review 比较两个实现方案，挑一个会改变设计的失败场景来推演。"

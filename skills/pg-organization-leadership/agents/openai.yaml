@@ -1,0 +1,4 @@
+interface:
+  display_name: "让改变有人接得住"
+  short_description: "看清各方承担的代价，安排可撤回的授权试点和独立交接演练"
+  default_prompt: "用 $pg-organization-leadership 帮我设计一次团队交接试点，模拟最有道理的反对意见。"

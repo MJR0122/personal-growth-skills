@@ -1,0 +1,4 @@
+interface:
+  display_name: "练习独立判断"
+  short_description: "保留第一版选择，在新证据下重新判断，并用陌生题检验理解程度"
+  default_prompt: "用 $pg-personal-development 给我一道陌生场景的决策题。先别给答案，等我作答再加入新证据。"

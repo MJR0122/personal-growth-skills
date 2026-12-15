@@ -1,0 +1,4 @@
+interface:
+  display_name: "从项目中提炼可验证的方法"
+  short_description: "对照最初预期和实际结果，留下一条带适用条件与反例的经验"
+  default_prompt: "用 $pg-project-retrospective 复盘这次选择，分开已经验证的结果和下一次需要验证的判断。"

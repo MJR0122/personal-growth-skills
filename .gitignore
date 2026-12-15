@@ -1,0 +1,13 @@
+/*
+!/.gitignore
+!/README.md
+!/README.en.md
+!/examples/
+/examples/*
+!/examples/print-studio.md
+!/skills/
+/skills/**
+!/skills/pg-*/
+!/skills/pg-*/SKILL.md
+!/skills/pg-*/agents/
+!/skills/pg-*/agents/openai.yaml

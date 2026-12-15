@@ -1,0 +1,4 @@
+interface:
+  display_name: "验证一项付费机会"
+  short_description: "从购买承诺到单客贡献，设计能让自己放弃错误想法的低成本试验"
+  default_prompt: "用 $pg-business-building 找出最脆弱的付费假设，设计一个有停止条件的小试验。"
