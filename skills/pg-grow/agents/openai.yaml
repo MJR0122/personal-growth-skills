@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人成长 · 公开版"
+  short_description: "从八项公开技能中选择适合当前问题的建议、练习或复盘方式"
+  default_prompt: "用 $pg-grow 帮我选择解决当前问题的方法，并说明什么证据会改变建议。"
