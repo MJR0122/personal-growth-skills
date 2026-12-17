@@ -2,9 +2,11 @@
 
 [中文首页](README.md) · [Practice case in Chinese](examples/print-studio.md)
 
-Install all nine folders for the optional [pg-grow](skills/pg-grow/SKILL.md) entry point. Try `$pg-grow Help me decide whether to buy a second printer.` It can draft a note in chat without saving it.
+Install all ten folders for the optional [pg-grow](skills/pg-grow/SKILL.md) entry point. Try `$pg-grow Help me decide whether to buy a second printer.` It can draft a note in chat without saving it.
 
-Eight independent, Chinese-language Codex skills for practicing decisions. The `pg-` prefix stands for **Personal Growth**. Each directory contains a plain-text skill definition and UI metadata.
+Nine independent, Chinese-language Codex skills for practicing decisions. The `pg-` prefix stands for **Personal Growth**. Each directory contains a plain-text skill definition and UI metadata.
+
+[pg-knowledge-base](skills/pg-knowledge-base/SKILL.md) drafts reusable notes and checks graph evidence supplied in chat. It does not open a vault or save files.
 
 ## Try one
 

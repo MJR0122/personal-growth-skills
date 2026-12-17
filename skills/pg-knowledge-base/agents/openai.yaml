@@ -1,0 +1,4 @@
+interface:
+  display_name: "知识库 · 公开版"
+  short_description: "从提供的经历中提炼可复用判断，发现跨项目专题并核对知识关联"
+  default_prompt: "用 $pg-knowledge-base 从这些材料中整理可复用的经验，标明证据、反例和待验证的问题。"

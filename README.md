@@ -2,7 +2,7 @@
 
 个人复盘会区分当时的选择、本人新发现、助手补充的解释、本人是否改判和换场景后的独立表现。笔记只在对话中呈现。
 
-Personal Growth Skills 是一套用 AI 训练独立判断力的 Codex 技能，涵盖从发现问题、做决策到项目复盘的 8 个场景。
+Personal Growth Skills 是一套用 AI 训练独立判断力的 Codex 技能，涵盖从发现问题、做决策到项目复盘的 9 个场景。
 
 ## 为什么会有这个项目？
 
@@ -50,7 +50,7 @@ AI 做得不够好，我就想方设法地教它。把自己的知识、经验�
 
 再现实一点，如果有一天离开了现在的工作环境，拿掉原有的平台、资源和人脉，我还剩下多少独立创造价值的能力？
 
-带着这些问题，我目前整理了八个 Skills。
+带着这些问题，我目前整理了九个 Skills。
 
 | Skill | 我想练习什么 |
 | --- | --- |
@@ -61,6 +61,7 @@ AI 做得不够好，我就想方设法地教它。把自己的知识、经验�
 | [pg-technical-design-review](skills/pg-technical-design-review/SKILL.md) | 理解技术原理，逐渐具备独立的架构设计和判断能力 |
 | [pg-organization-leadership](skills/pg-organization-leadership/SKILL.md) | 理解组织、利益和人，学会调动资源，把事情做成 |
 | [pg-business-building](skills/pg-business-building/SKILL.md) | 发现商业机会，验证一个想法到底能不能赚到钱 |
+| [pg-knowledge-base](skills/pg-knowledge-base/SKILL.md) | 从不同经历中提炼可复用的经验，对照材料核查证据和图谱关联 |
 | [pg-project-retrospective](skills/pg-project-retrospective/SKILL.md) | 把做过的事情转化成下一次可以用得上的经验 |
 
 这些也是我自己想要持续提升的能力。有些已经有了一定的积累，有些还在摸索。
@@ -73,8 +74,9 @@ AI 做得不够好，我就想方设法地教它。把自己的知识、经验�
 
 ## 不知道选哪一项？
 
-安装八项技能和[统一入口](skills/pg-grow/SKILL.md)后，直接说出任务。也可以单独安装某项技能，直接用它的名字。
+安装九项技能和[统一入口](skills/pg-grow/SKILL.md)后，直接说出任务。也可以单独安装某项技能，直接用它的名字。
 
+- `$pg-knowledge-base 根据下面两段经历，提炼一个下次能用的判断，并说明什么情况下它会失效。`
 - `$pg-grow 印刷工作室周末排队，工作日空闲。要不要买新机器？`
 - `$pg-grow 用这个问题练我，先别给答案。`
 - `$pg-grow 把刚才的讨论整理成一条下次可以复用的笔记。`
@@ -107,7 +109,7 @@ $pg-project-framing 我只能投入半天做验证。请给出两种解释，
 
 每个目录内只有 `SKILL.md` 与 `agents/openai.yaml`。可以下载仓库 ZIP，解压后将需要的 `skills/pg-*` 目录复制到个人技能目录 `~/.agents/skills/`。保留每个技能的文件夹层级。若已有同名目录，先核对差异。
 
-在 macOS 或 Linux 上，也可以用下面的命令安装八项技能和统一入口。已有同名目录会跳过。
+在 macOS 或 Linux 上，也可以用下面的命令安装九项技能和统一入口。已有同名目录会跳过。
 
 ```sh
 git clone https://github.com/MJR0122/personal-growth-skills.git
